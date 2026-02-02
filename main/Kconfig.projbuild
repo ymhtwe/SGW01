@@ -1,0 +1,87 @@
+menu "SIM7600 Configuration"
+    config GSM_APN
+        string "APN Name"
+        default "internet"
+        help
+            Access Point Name for cellular data connection
+
+    config GSM_USER
+        string "APN Username"
+        default ""
+        help
+            Username for APN authentication (leave empty if not required)
+
+    config GSM_PASS
+        string "APN Password"
+        default ""
+        help
+            Password for APN authentication (leave empty if not required)
+endmenu
+
+menu "ThingsBoard Configuration"
+    config TB_BROKER
+        string "ThingsBoard Server"
+        default "demo.thingsboard.io"
+        help
+            ThingsBoard server hostname or IP address
+
+    config TB_PORT
+        int "ThingsBoard Port"
+        default 1883
+        range 1 65535
+        help
+            ThingsBoard MQTT port (default: 1883)
+
+    config TB_TOKEN
+        string "Device Access Token"
+        default "YOUR_DEVICE_TOKEN"
+        help
+            ThingsBoard device access token (used as MQTT username)
+
+    config TB_CLIENT_ID
+        string "MQTT Client ID"
+        default "ESP32_SGW01"
+        help
+            MQTT client identifier
+
+    config TB_PUB_TOPIC
+        string "Telemetry Publish Topic"
+        default "v1/devices/me/telemetry"
+        help
+            Topic for publishing telemetry data
+
+    config TB_SUB_TOPIC
+        string "Attributes Subscribe Topic"
+        default "v1/devices/me/attributes"
+        help
+            Topic for subscribing to device attributes
+endmenu
+
+menu "Modbus Configuration"
+    config MODBUS_SLAVE_ADDR
+        int "Modbus Slave Address"
+        default 1
+        range 1 247
+        help
+            Modbus RTU slave address of the solar pump controller
+
+    config MODBUS_BAUD_RATE
+        int "Modbus Baud Rate"
+        default 9600
+        help
+            Modbus RTU baud rate
+
+    config MODBUS_READ_INTERVAL_MS
+        int "Modbus Read Interval (ms)"
+        default 100
+        range 50 10000
+        help
+            Interval between Modbus register reads in milliseconds
+
+    config MQTT_PUBLISH_INTERVAL_MS
+        int "MQTT Publish Interval (ms)"
+        default 200
+        range 100 60000
+        help
+            Interval between MQTT telemetry publishes in milliseconds
+endmenu

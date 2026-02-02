@@ -1,0 +1,29 @@
+{
+  "idf.port": "/dev/ttyACM0",
+  "idf.adapterTargetName": "esp32s3",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.flashType": "UART",
+  "idf.espIdfPath": "/home/ymhtwe/esp/esp-idf",
+  "idf.pythonBinPath": "/home/ymhtwe/.espressif/python_env/idf5.4_py3.10_env/bin/python",
+  "idf.toolsPath": "/home/ymhtwe/.espressif",
+  "idf.customExtraPaths": "/home/ymhtwe/.espressif/tools/xtensa-esp-elf-gdb/14.2_20240403/xtensa-esp-elf-gdb/bin:/home/ymhtwe/.espressif/tools/riscv32-esp-elf-gdb/14.2_20240403/riscv32-esp-elf-gdb/bin:/home/ymhtwe/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20240530/xtensa-esp-elf/bin:/home/ymhtwe/.espressif/tools/riscv32-esp-elf/esp-13.2.0_20240530/riscv32-esp-elf/bin:/home/ymhtwe/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/home/ymhtwe/.espressif/tools/cmake/3.24.0/bin:/home/ymhtwe/.espressif/tools/openocd-esp32/v0.12.0-esp32-20240821/openocd-esp32/bin:/home/ymhtwe/.espressif/tools/ninja/1.11.1:/home/ymhtwe/.espressif/tools/esp-rom-elfs/20240305",
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "/home/ymhtwe/.espressif/tools/openocd-esp32/v0.12.0-esp32-20240821/openocd-esp32/share/openocd/scripts",
+    "ESP_ROM_ELF_DIR": "/home/ymhtwe/.espressif/tools/esp-rom-elfs/20240305/",
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.gitPath": "git",
+  "idf.espIdfPathWin": "D:\\esp\\esp-idf\\v5.5.2\\esp-idf",
+  "idf.toolsPathWin": "D:\\esp\\.espressif",
+  "idf.pythonInstallPath": "D:\\esp\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.portWin": "COM5",
+  "idf.monitorPort": "COM5",
+  "clangd.path": "D:\\esp\\.espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\YMH\\Myannovation\\Projects\\SGW01\\FW\\expired\\sgw01_v1.0.0\\build"
+  ]
+}
