@@ -642,7 +642,7 @@
         "uuid": "db76ace7-f5c7-4d59-a41e-32cd997aea7f"
       }
     ],
-    "used_designators": "U20-21,C31-33,LED3-4,R45-51,#PWR33-37,SW1-2",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
