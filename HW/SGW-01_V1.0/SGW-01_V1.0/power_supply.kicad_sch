@@ -8217,10 +8217,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e6da76a1-2fb4-4a59-a390-6febc0e94dee")
 		(property "Reference" "C1"
-			(at 209.55 33.02 0)
+			(at 209.296 30.226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8229,8 +8228,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 208.28 40.64 0)
+		(property "Value" "100 nF"
+			(at 210.566 33.528 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -391,7 +391,132 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Module:ESP32-C6-MINI-1"
+		(symbol "SGW-01_LIB:C0603"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.762 8.636 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SGW-01-LIB:C0603"
+				(at -1.016 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CAP CER 10uF 50V X7R 0603"
+				(at -1.016 -10.668 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C0603_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C0603_1_1"
+				(pin input line
+					(at -2.54 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SGW-01_LIB:ESP32-C6-MINI-1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -417,7 +542,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
+			(property "Footprint" "SGW-01-LIB:ESP32-C6-MINI-1"
 				(at 17.78 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -441,6 +566,28 @@
 			)
 			(property "Description" "RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna"
 				(at 0 39.37 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ESP32-C6-MINI-1-N4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5736265"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1461,131 +1608,6 @@
 						)
 					)
 					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "SGW-01_LIB:C0603"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.762 8.636 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "SGW-01-LIB:C0603"
-				(at -1.016 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "CAP CER 10uF 50V X7R 0603"
-				(at -1.016 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C0603_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C0603_1_1"
-				(pin input line
-					(at -2.54 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6398,241 +6420,6 @@
 		)
 	)
 	(symbol
-		(lib_id "RF_Module:ESP32-C6-MINI-1")
-		(at 97.79 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "083ed098-1b63-4ea9-b685-c7a88df24495")
-		(property "Reference" "U1"
-			(at 99.9333 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ESP32-C6-MINI-1"
-			(at 99.9333 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
-			(at 115.57 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c6-mini-1_mini-1u_datasheet_en.pdf"
-			(at 97.79 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna"
-			(at 97.79 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "24"
-			(uuid "d89e62a5-adfd-438e-8c05-75216f3ccf61")
-		)
-		(pin "4"
-			(uuid "9b544f90-4bc9-43d3-9219-18daea0e01cd")
-		)
-		(pin "7"
-			(uuid "4fe22204-a697-42c1-9ebd-d0371f78b5e7")
-		)
-		(pin "13"
-			(uuid "f8490bbb-7e96-46a2-b1c0-c4f3e6809b9b")
-		)
-		(pin "6"
-			(uuid "20e6891a-bd38-484f-837e-3154456f131b")
-		)
-		(pin "15"
-			(uuid "ad89368b-61d9-433f-bdb9-d482a0876b2f")
-		)
-		(pin "1"
-			(uuid "4dc444ee-21be-49d0-9c12-77c99a6263a0")
-		)
-		(pin "8"
-			(uuid "d8453b21-e108-4ca9-9b4c-c56c28a969cb")
-		)
-		(pin "17"
-			(uuid "322f2ada-3d6e-4a75-9b7d-a92b97725ea2")
-		)
-		(pin "19"
-			(uuid "7ad4a7bc-1038-4e12-a6b8-054c6232885a")
-		)
-		(pin "21"
-			(uuid "14bb6812-2edd-4e39-bb06-1af4f883141d")
-		)
-		(pin "9"
-			(uuid "05e9ae97-67c0-4766-8282-3cbe3426aac0")
-		)
-		(pin "10"
-			(uuid "3fe18a73-5361-4fd4-9895-406466b3d23b")
-		)
-		(pin "5"
-			(uuid "3ce2560d-f7b4-4101-a042-830c5acfc332")
-		)
-		(pin "12"
-			(uuid "4e71a054-6be3-4c47-a10d-fcd693effa1e")
-		)
-		(pin "23"
-			(uuid "eaa4acf8-160a-4111-acc5-34d297f0f5cf")
-		)
-		(pin "3"
-			(uuid "cc0d05db-0f56-44aa-add5-028d4b90dbef")
-		)
-		(pin "2"
-			(uuid "e503e8db-07af-4132-bc9f-a44dc3b5a41a")
-		)
-		(pin "11"
-			(uuid "918919a3-5ff9-4a41-953b-17386755f8a5")
-		)
-		(pin "14"
-			(uuid "e16fc899-7a74-4adc-99ff-e3b005ea0883")
-		)
-		(pin "16"
-			(uuid "eb172528-49b4-44f9-8945-65977a81902c")
-		)
-		(pin "20"
-			(uuid "f2160394-d7aa-4718-8fc1-8d4f55c561cf")
-		)
-		(pin "18"
-			(uuid "3762eaae-7f81-44e3-95df-ba12133f22e5")
-		)
-		(pin "22"
-			(uuid "e9ca5250-e6ea-43ad-aa01-188b137a478a")
-		)
-		(pin "27"
-			(uuid "9248f475-b96c-42d2-a258-d8fba142bbdd")
-		)
-		(pin "49"
-			(uuid "857c33c8-3baa-47ee-a98d-a9b0a60e5839")
-		)
-		(pin "34"
-			(uuid "910e0eac-3540-45a2-b6de-f613f806e921")
-		)
-		(pin "42"
-			(uuid "d76ba26f-e592-4cf0-9da5-4a1f1460f796")
-		)
-		(pin "32"
-			(uuid "854e2223-9912-4d80-8f00-46b3a547801c")
-		)
-		(pin "46"
-			(uuid "2a7d5496-a059-4bf1-85a0-aa68fe1a0268")
-		)
-		(pin "31"
-			(uuid "581d3793-5bf6-48e7-936c-caf27e90ff34")
-		)
-		(pin "37"
-			(uuid "59271cdf-7a8c-49ca-b721-4a05d03f3d82")
-		)
-		(pin "30"
-			(uuid "b3c31b6d-07ac-46fb-8913-98a92d3ccd2e")
-		)
-		(pin "38"
-			(uuid "8fb0e1a9-5f4b-4f3e-a3b1-4d0a751baec8")
-		)
-		(pin "35"
-			(uuid "1ba44d40-8c89-4158-a0c2-4a76157c433f")
-		)
-		(pin "26"
-			(uuid "4a69ec8d-c678-48ca-9c6a-cd8a0dedcef3")
-		)
-		(pin "28"
-			(uuid "a27fbce8-32d7-45ad-b858-6aed54434d88")
-		)
-		(pin "39"
-			(uuid "9f4b4834-f5ae-40c7-bdbe-f34ebdb3313f")
-		)
-		(pin "40"
-			(uuid "a6142ffd-d58d-4711-98cd-9e5bbe803b2b")
-		)
-		(pin "41"
-			(uuid "c68f9358-4843-4236-a8b7-f00303790014")
-		)
-		(pin "33"
-			(uuid "ae8d7e3c-ad48-45be-ab95-26f1ba0a5b10")
-		)
-		(pin "43"
-			(uuid "72750de6-8477-401b-8561-50b9043a98a9")
-		)
-		(pin "44"
-			(uuid "9eb3dfa2-eb4e-4676-bb14-a593cc0bdd49")
-		)
-		(pin "25"
-			(uuid "f95278ab-0583-462d-9bdc-d7a8c79a92a0")
-		)
-		(pin "29"
-			(uuid "80be5d13-2e13-407e-b045-b2aa21046b29")
-		)
-		(pin "45"
-			(uuid "60400dec-356b-497b-9331-f45f6452fed6")
-		)
-		(pin "47"
-			(uuid "79dcb5fd-96c9-4a68-b6f3-af735dfe3713")
-		)
-		(pin "48"
-			(uuid "f1719d93-8b4c-42ad-ac87-3cdc5299b090")
-		)
-		(pin "36"
-			(uuid "b7e5b051-366b-497a-8bdc-b2aedf6f7935")
-		)
-		(pin "50"
-			(uuid "08708641-d9ee-47d0-9847-0738ae86d82f")
-		)
-		(pin "52"
-			(uuid "8736b3e0-d69f-43b4-a588-7e82e3778649")
-		)
-		(pin "51"
-			(uuid "fdee9d7e-bdc4-45e8-886d-ce7e4600278a")
-		)
-		(pin "53"
-			(uuid "9b93a910-5fae-4054-b8d3-c1d4cc151fdb")
-		)
-		(instances
-			(project "SGW-01_V1.0"
-				(path "/cd650257-fb32-4b2a-bb61-43f34cc6d775"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SGW-01_LIB:MMBT3904TT1G")
 		(at 264.16 144.78 0)
 		(unit 1)
@@ -6734,6 +6521,263 @@
 			(project "SGW-01_V1.0"
 				(path "/cd650257-fb32-4b2a-bb61-43f34cc6d775"
 					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SGW-01_LIB:ESP32-C6-MINI-1")
+		(at 97.79 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e02026a-e9cb-404a-bb6e-c04b78158be6")
+		(property "Reference" "U22"
+			(at 99.9333 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESP32-C6-MINI-1"
+			(at 99.9333 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SGW-01-LIB:ESP32-C6-MINI-1"
+			(at 115.57 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c6-mini-1_mini-1u_datasheet_en.pdf"
+			(at 97.79 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna"
+			(at 97.79 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESP32-C6-MINI-1-N4"
+			(at 97.79 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5736265"
+			(at 97.79 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "32"
+			(uuid "db0646c1-389e-4d15-bdf5-8c37cc78a34c")
+		)
+		(pin "14"
+			(uuid "170b930a-4ebc-47fd-a144-4309b267b1fa")
+		)
+		(pin "21"
+			(uuid "cc1bcee0-e1c2-4117-956e-2c555069261d")
+		)
+		(pin "26"
+			(uuid "766cdf44-57df-4e4c-a9de-9be77aab4131")
+		)
+		(pin "23"
+			(uuid "b3f65f1b-d1b3-42d2-abda-23402443fd68")
+		)
+		(pin "31"
+			(uuid "cf11676e-2089-488f-8c2b-ec3f7284de40")
+		)
+		(pin "34"
+			(uuid "b4e79a91-18a5-48b2-bd8f-72215d3497e5")
+		)
+		(pin "17"
+			(uuid "63728ea3-35a3-4554-b923-1e51b1a0e9c9")
+		)
+		(pin "16"
+			(uuid "fbb965b2-55d4-4df8-afaa-4db14192c0e6")
+		)
+		(pin "18"
+			(uuid "b670f447-1c56-47b8-9499-7a21f680dccc")
+		)
+		(pin "22"
+			(uuid "2e8abe40-708e-446a-97f3-8405721b8b18")
+		)
+		(pin "24"
+			(uuid "42d866e7-6623-4283-bf40-8f0ab0cf9ccb")
+		)
+		(pin "25"
+			(uuid "b9c1f4e2-7e44-46f4-ac87-a0debeb1a98d")
+		)
+		(pin "13"
+			(uuid "268589a6-f731-431d-bbf3-d5be1551b3ec")
+		)
+		(pin "20"
+			(uuid "b60e34d2-5a07-486b-8796-fb4a87c7bdda")
+		)
+		(pin "28"
+			(uuid "104ffebc-ccde-4507-b149-fc753a6af91e")
+		)
+		(pin "29"
+			(uuid "932ca8d0-743d-4a34-85a8-b62fce885ab1")
+		)
+		(pin "19"
+			(uuid "f8be29c6-d5a3-4717-b711-9e023a9f9d69")
+		)
+		(pin "30"
+			(uuid "d67cd6e0-12cc-4a34-9053-5ecce464f1a1")
+		)
+		(pin "15"
+			(uuid "235f1654-6155-432c-abf8-3d7f30c5b514")
+		)
+		(pin "12"
+			(uuid "48acfc8b-9d86-43aa-929e-83f83e031c73")
+		)
+		(pin "27"
+			(uuid "8865ee3c-bdbc-486d-b58a-4862cfd88961")
+		)
+		(pin "33"
+			(uuid "07edfd1d-5661-47ab-9bab-eda04b47cf71")
+		)
+		(pin "37"
+			(uuid "fec11763-9784-489d-9959-3b0a394d6029")
+		)
+		(pin "38"
+			(uuid "88133f6e-443f-41c3-a201-44c67c1138d5")
+		)
+		(pin "51"
+			(uuid "db8ab6b4-1008-45ba-b491-cfe55922bee9")
+		)
+		(pin "41"
+			(uuid "9c049bdc-9d2b-49e6-830f-6eb3d08e0b96")
+		)
+		(pin "47"
+			(uuid "e4119b6b-83bc-4f8d-979c-73a47e43048d")
+		)
+		(pin "39"
+			(uuid "1f91253e-6fec-4fee-bf8b-0a721d18f83b")
+		)
+		(pin "45"
+			(uuid "4fcc3087-3bac-4519-9f3b-eb4cbf62a9a6")
+		)
+		(pin "48"
+			(uuid "ff6f5a0a-1ed6-4510-8fb4-2cdf0a197afe")
+		)
+		(pin "35"
+			(uuid "db955c8c-d445-413c-b8ab-fb775d814d66")
+		)
+		(pin "42"
+			(uuid "2e7c1131-f84f-4910-ba96-17c58ca6e1d7")
+		)
+		(pin "40"
+			(uuid "2051a249-a46d-4343-86f1-9f36f59a7d6d")
+		)
+		(pin "43"
+			(uuid "afd053ae-f0cd-4341-b65d-2a49f06dbec1")
+		)
+		(pin "36"
+			(uuid "9be28a75-4f63-42b0-9cbf-bc8ca669c886")
+		)
+		(pin "46"
+			(uuid "d06659a2-0fd2-4188-aa38-cd77538f51d6")
+		)
+		(pin "50"
+			(uuid "775b6e24-aff0-4cc4-a41b-15f013d37f0d")
+		)
+		(pin "52"
+			(uuid "b80c7a18-edfc-4115-af97-9840f52db5f0")
+		)
+		(pin "53"
+			(uuid "072e2db2-bb25-4d42-ad19-72c2d733a08f")
+		)
+		(pin "44"
+			(uuid "52628929-0e5e-4081-ac33-074c6106e4b8")
+		)
+		(pin "49"
+			(uuid "ae0ceb58-77ce-4c83-bbf6-9ef1c352c421")
+		)
+		(pin "11"
+			(uuid "f3c0deee-9f58-405a-9a61-bcdfb11d6616")
+		)
+		(pin "1"
+			(uuid "562d5d02-1827-4f1b-b286-5104c1e9fb9c")
+		)
+		(pin "5"
+			(uuid "65d4d9a2-a806-4c13-9d74-d2a46efd339d")
+		)
+		(pin "7"
+			(uuid "4b9d11b0-53c7-4d88-a39c-af78873b48b2")
+		)
+		(pin "4"
+			(uuid "fd5fe825-65fe-423c-a32d-0cef17da2934")
+		)
+		(pin "8"
+			(uuid "e6412f8f-21b2-4962-a5cc-98546ab90d4f")
+		)
+		(pin "3"
+			(uuid "13011a56-ce8e-47f8-ac74-7b41950871aa")
+		)
+		(pin "9"
+			(uuid "30bf9505-62cb-4a44-bb1f-235842b73a10")
+		)
+		(pin "10"
+			(uuid "b14efe9c-06d5-488a-8d6d-ba6f1df1b132")
+		)
+		(pin "2"
+			(uuid "5c8c6815-f87b-42a9-b93d-9ea641ae4b41")
+		)
+		(pin "6"
+			(uuid "00ef20b2-4fea-4f7a-b96c-3aff9c021c2f")
+		)
+		(instances
+			(project "SGW-01_V1.0"
+				(path "/cd650257-fb32-4b2a-bb61-43f34cc6d775"
+					(reference "U22")
 					(unit 1)
 				)
 			)
